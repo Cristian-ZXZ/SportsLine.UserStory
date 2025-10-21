@@ -2,6 +2,7 @@ import express from 'express';
 import dotenv from 'dotenv';
 dotenv.config();
 import { initDb } from './models';
+import authRoutes from './routes/authRoutes';
 
 const app = express();
 app.use(express.json());
@@ -18,3 +19,6 @@ initDb()
     console.error('❌ Error DB:', err);
     process.exit(1);
   });
+
+
+app.use('/auth', authRoutes);

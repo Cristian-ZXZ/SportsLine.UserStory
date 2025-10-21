@@ -14,6 +14,7 @@
     "cors": "^x.x.x",
     "dotenv": "^x.x.x",
     "express": "^x.x.x",
+    "jsonwebtoken": "^9.0.2",
     "pg": "^x.x.x",
     "pg-hstore": "^x.x.x",
     "sequelize": "^x.x.x"
@@ -22,6 +23,7 @@
     "@types/bcrypt": "^x.x.x",
     "@types/cors": "^x.x.x",
     "@types/express": "^x.x.x",
+    "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^x.x.x",
     "eslint": "^x.x.x",
     "prettier": "^x.x.x",
