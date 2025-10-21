@@ -1,0 +1,31 @@
+{
+  "name": "sportsline-backend",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "seed": "ts-node src/seeders/seed.ts"
+  },
+  "dependencies": {
+    "bcrypt": "^x.x.x",
+    "cors": "^x.x.x",
+    "dotenv": "^x.x.x",
+    "express": "^x.x.x",
+    "pg": "^x.x.x",
+    "pg-hstore": "^x.x.x",
+    "sequelize": "^x.x.x"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^x.x.x",
+    "@types/cors": "^x.x.x",
+    "@types/express": "^x.x.x",
+    "@types/node": "^x.x.x",
+    "eslint": "^x.x.x",
+    "prettier": "^x.x.x",
+    "ts-node-dev": "^x.x.x",
+    "typescript": "^x.x.x"
+  }
+}
