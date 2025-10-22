@@ -1,24 +1,23 @@
-import express from 'express';
-import dotenv from 'dotenv';
-dotenv.config();
-import { initDb } from './models';
-import authRoutes from './routes/authRoutes';
+import express from "express";
+import productosRoutes from "./routes/productoRoutes";
+import clientesRoutes from "./routes/clienteRoutes";
+import { swaggerDocs } from "./swagger/swagger";
+import { errorHandler } from "./middleware/errorHandler";
 
 const app = express();
+const PORT = 3000;
+
 app.use(express.json());
 
-app.get('/', (req, res) => res.json({ status: 'ok' }));
+// Rutas principales
+app.use("/productos", productosRoutes);
+app.use("/clientes", clientesRoutes);
 
-const PORT = process.env.PORT || 3000;
+// Swagger
+swaggerDocs(app, PORT);
 
-initDb()
-  .then(() => {
-    app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
-  })
-  .catch((err) => {
-    console.error('❌ Error DB:', err);
-    process.exit(1);
-  });
+app.listen(PORT, () => {
+  console.log(`🚀 Servidor corriendo en el puerto ${PORT}`);
+});
 
-
-app.use('/auth', authRoutes);
+app.use(errorHandler);
