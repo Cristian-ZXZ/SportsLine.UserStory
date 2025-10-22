@@ -1,24 +1,5 @@
-Perfecto 🔥 Cristian — aquí tienes el **README.md final**, totalmente profesional y adaptado a tu proyecto **SportsLine**, siguiendo buenas prácticas de documentación para proyectos Node.js + TypeScript + Sequelize + Swagger + Docker.
 
-Incluye:
 
-* Introducción
-* Requisitos
-* Instalación paso a paso
-* Configuración
-* Estructura del proyecto
-* Ejecución (local y Docker)
-* API endpoints
-* Cifrado híbrido
-* Swagger Docs
-* Seeder y base de datos
-* Créditos
-
----
-
-## 🧾 **README.md**
-
-```markdown
 # 🏋️‍♂️ SportsLine - Sistema de Gestión de Ventas y Stock
 
 Sistema backend desarrollado en **Node.js**, **TypeScript**, **Express**, **Sequelize** y **PostgreSQL**, diseñado para gestionar **clientes**, **productos** y **pedidos** con **validaciones de stock**, **autenticación de usuarios**, **cifrado híbrido (AES + RSA)** y **documentación interactiva con Swagger**.
@@ -335,12 +316,3 @@ Desarrollador Backend | Node.js | TypeScript | PostgreSQL
 Este proyecto se distribuye bajo licencia **MIT**.
 Puedes modificarlo, usarlo o mejorarlo libremente citando al autor.
 
----
-
-```
-
----
-
-## 💡 Recomendación final
-👉 Guarda este archivo como `README.md` en la raíz del proyecto.  
-👉 Si vas a entregarlo en GitHub, este archivo se mostrará automáticamente como presentación principal del repositorio.
