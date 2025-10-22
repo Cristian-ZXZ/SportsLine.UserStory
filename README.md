@@ -1,19 +1,19 @@
 
 
-# 🏋️‍♂️ SportsLine - Sistema de Gestión de Ventas y Stock
+# SportsLine - Sistema de Gestión de Ventas y Stock
 
 Sistema backend desarrollado en **Node.js**, **TypeScript**, **Express**, **Sequelize** y **PostgreSQL**, diseñado para gestionar **clientes**, **productos** y **pedidos** con **validaciones de stock**, **autenticación de usuarios**, **cifrado híbrido (AES + RSA)** y **documentación interactiva con Swagger**.
 
 ---
 
-## 📌 **Objetivo**
+## **Objetivo**
 
 El sistema busca facilitar la trazabilidad de las ventas y el control de inventarios mediante una API REST estructurada y segura.  
 Incluye autenticación JWT, roles de usuario, validación de datos, gestión de relaciones y cifrado de datos sensibles.
 
 ---
 
-## ⚙️ **Tecnologías principales**
+## **Tecnologías principales**
 
 | Tecnología | Uso |
 |-------------|-----|
@@ -29,7 +29,7 @@ Incluye autenticación JWT, roles de usuario, validación de datos, gestión de 
 
 ---
 
-## 📁 **Estructura del proyecto**
+##  **Estructura del proyecto**
 
 ```
 
@@ -80,11 +80,11 @@ src/
 
 ---
 
-## 🚀 **Instalación y configuración**
+## **Instalación y configuración**
 
 ### 🔹 1. Clonar el repositorio
 ```bash
-git clone https://github.com/<tu-usuario>/SportsLine.git
+git clone https://github.com/Cristian-ZXZ/SportsLine.UserStory.git
 cd SportsLine
 ````
 
@@ -151,7 +151,7 @@ npm run seed
 
 ---
 
-## 🧩 **Ejecución local (sin Docker)**
+## **Ejecución local (sin Docker)**
 
 Si prefieres ejecutarlo sin contenedores:
 
@@ -183,7 +183,7 @@ Authorization: Bearer <tu_token>
 
 ---
 
-## 🧾 **Endpoints principales**
+##  **Endpoints principales**
 
 ### 🧍 Clientes
 
@@ -221,7 +221,7 @@ Authorization: Bearer <tu_token>
 
 ---
 
-## 🔒 **Cifrado híbrido (AES + RSA)**
+## **Cifrado híbrido (AES + RSA)**
 
 Las operaciones sensibles (como el registro de pedidos) usan **cifrado simétrico AES-256-CBC** y claves **RSA públicas/privadas** opcionales para garantizar seguridad y trazabilidad.
 
@@ -237,11 +237,11 @@ Esto protege datos financieros o transaccionales sensibles antes de ser transmit
 
 ---
 
-## 📘 **Swagger API Docs**
+##  **Swagger API Docs**
 
 Una vez el servidor esté corriendo, accede a:
 
-👉 [http://localhost:3000/api-docs](http://localhost:3000/api-docs)
+- [http://localhost:3000/api-docs](http://localhost:3000/api-docs)
 
 Allí podrás:
 
@@ -251,7 +251,7 @@ Allí podrás:
 
 ---
 
-## 🧠 **Validaciones**
+##  **Validaciones**
 
 Todas las entidades (`clientes`, `productos`, `pedidos`) incluyen validaciones implementadas con **express-validator**.
 
@@ -264,7 +264,7 @@ body("precio").isDecimal().withMessage("El precio debe ser numérico");
 
 ---
 
-## 🧮 **Base de datos (relaciones)**
+##**Base de datos (relaciones)**
 
 * Un **Cliente** puede tener muchos **Pedidos**
 * Un **Pedido** puede tener muchos **Productos** (relación muchos a muchos)
@@ -281,7 +281,7 @@ Campos: `pedidoId`, `productoId`, `cantidad`, `subtotal`
 
 ---
 
-## 🧩 **Scripts NPM**
+##  **Scripts NPM**
 
 | Comando         | Descripción                                     |
 | --------------- | ----------------------------------------------- |
@@ -292,7 +292,7 @@ Campos: `pedidoId`, `productoId`, `cantidad`, `subtotal`
 
 ---
 
-## 🧠 **Criterios de aceptación cumplidos**
+## **Criterios de aceptación cumplidos**
 
 ✅ CRUD de clientes y productos
 ✅ Registro y consulta de pedidos
@@ -303,7 +303,7 @@ Campos: `pedidoId`, `productoId`, `cantidad`, `subtotal`
 
 ---
 
-## ✨ **Autor**
+## **Autor**
 
 👤 **Cristian C.C.**
 Desarrollador Backend | Node.js | TypeScript | PostgreSQL
